@@ -1,0 +1,4 @@
+Build và xuất code giúp mình 1 ứng dụng apk trên android TV có cấu hình cho ứng dụng MAPNUM:
+Thiết bị	TCL chạy Google TV / Android TV
+Android	12, 13, 14
+Map các phím trên remote để mở nhanh các ứng dụng, sử dụng bật hỗ trợ tiếp cận trong setting.

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- Dark gradient-like backdrop -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M0,0h320v180h-320z" />
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M0,120 L320,60 L320,180 L0,180 Z" />
+    <!-- Accent bar -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M0,0h10v180h-10z" />
+    <!-- Remote silhouette on left -->
+    <path
+        android:fillColor="#334155"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.5"
+        android:pathData="M48,34 h52 a14,14 0 0 1 14,14 v84 a14,14 0 0 1 -14,14 h-52 a14,14 0 0 1 -14,-14 v-84 a14,14 0 0 1 14,-14 z" />
+    <!-- Keypad dots 3x3 -->
+    <path android:fillColor="#38BDF8" android:pathData="M56,56 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#38BDF8" android:pathData="M74,56 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#38BDF8" android:pathData="M92,56 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#F8FAFC" android:pathData="M56,78 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#F8FAFC" android:pathData="M74,78 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#F8FAFC" android:pathData="M92,78 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#22C55E" android:pathData="M56,100 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#F59E0B" android:pathData="M74,100 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#EF4444" android:pathData="M92,100 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#94A3B8" android:pathData="M74,124 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    <!-- Stylized M N bars representing MAPNUM -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M142,112 V68 h10 l14,24 l14,-24 h10 v44 h-10 V86 l-14,22 l-14,-22 v26 z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M204,112 V68 h10 l22,28 V68 h10 v44 h-10 l-22,-28 v28 z" />
+    <!-- Accent underline -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M142,124 h104 v5 h-104 z" />
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M142,135 h70 v3 h-70 z" />
+</vector>

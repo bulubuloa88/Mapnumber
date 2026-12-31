@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MAPNUM</string>
+    <string name="app_subtitle">Gán phím nhanh cho Remote TCL Android TV / Google TV (Android 12–14)</string>
+    <string name="accessibility_service_label">MAPNUM - Gán phím nhanh Remote</string>
+    <string name="accessibility_service_description">Cho phép MAPNUM lắng nghe các phím trên điều khiển từ xa (remote) TCL để mở nhanh ứng dụng bạn đã cấu hình. Ứng dụng không thu thập hay gửi dữ liệu cá nhân.</string>
+
+    <string name="status_active">ĐANG HOẠT ĐỘNG</string>
+    <string name="status_paused">ĐANG TẠM DỪNG</string>
+    <string name="status_inactive">CHƯA BẬT HỖ TRỢ TIẾP CẬN</string>
+
+    <string name="btn_open_accessibility">Mở Hỗ trợ tiếp cận</string>
+    <string name="btn_add_key">+ Bắt phím Remote</string>
+    <string name="btn_toggle_on">Trạng thái: BẬT</string>
+    <string name="btn_toggle_off">Trạng thái: TẮT</string>
+    <string name="btn_settings">Cài đặt &amp; Hướng dẫn</string>
+
+    <string name="unassigned_hint">Chưa gán — Nhấn OK để chọn ứng dụng</string>
+    <string name="trigger_single">Nhấn 1 lần</string>
+    <string name="trigger_long">Nhấn giữ</string>
+</resources>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="440dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="22dp">
+
+    <TextView
+        android:id="@+id/tvOptionTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cấu hình phím"
+        android:textColor="@color/tv_text_primary"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvOptionSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="16dp"
+        android:textColor="@color/tv_text_secondary"
+        android:textSize="13sp" />
+
+    <Button
+        android:id="@+id/btnOptChooseApp"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_button_primary_tv"
+        android:focusable="true"
+        android:text="Chọn / Đổi ứng dụng"
+        android:textAllCaps="false"
+        android:textColor="@color/tv_text_primary"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnOptToggleTrigger"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_button_tv"
+        android:focusable="true"
+        android:text="Kiểu kích hoạt: Nhấn 1 lần"
+        android:textAllCaps="false"
+        android:textColor="@color/tv_text_primary"
+        android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/btnOptClear"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_button_tv"
+        android:focusable="true"
+        android:text="Xóa gán phím này"
+        android:textAllCaps="false"
+        android:textColor="@color/tv_red"
+        android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/btnOptClose"
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:background="@drawable/bg_button_tv"
+        android:focusable="true"
+        android:text="Đóng"
+        android:textAllCaps="false"
+        android:textColor="@color/tv_text_secondary"
+        android:textSize="14sp" />
+</LinearLayout>
